@@ -165,6 +165,51 @@ footer{padding:35px 5% 18px}
 footer h3{font-size:18px;margin-bottom:9px}
 footer p,footer a{font-size:11px;line-height:1.85}
 .copyright{margin-top:22px;line-height:1.7}
+  /* FIX HEADER MOBILE */
+header{
+  width:100%;
+  max-width:100%;
+  box-sizing:border-box;
+  overflow:hidden;
+}
+
+.logo{
+  font-size:13px;
+  letter-spacing:0;
+  padding-left:30px;
+  white-space:nowrap;
+}
+
+.logo:before{
+  font-size:26px;
+  line-height:28px;
+}
+
+.logo small{
+  display:none;
+}
+
+.header-right{
+  display:flex;
+  align-items:center;
+  gap:5px;
+  min-width:0;
+}
+
+.nav-languages{
+  gap:6px;
+  margin-left:5px;
+  padding-left:7px;
+  flex-shrink:0;
+}
+
+.nav-languages button{
+  font-size:9px;
+}
+
+.menu-btn{
+  flex-shrink:0;
+}
 }
   .nav-languages {
   display: flex;
