@@ -273,6 +273,225 @@ header{
   color: #D6A43B;
   font-weight: bold;
 }
+  /* ===== COMPACT MOBILE LAYOUT ===== */
+@media (max-width:650px){
+
+  html,body{
+    width:100%;
+    max-width:100%;
+    overflow-x:hidden;
+  }
+
+  /* HEADER */
+  header{
+    min-height:105px;
+    height:auto;
+    padding:8px 4%;
+    gap:5px;
+  }
+
+  .logo{
+    font-size:15px;
+  }
+
+  .logo small{
+    display:none;
+  }
+
+  .header-right{
+    width:100%;
+    gap:5px;
+    margin:0;
+    padding:0;
+  }
+
+  .nav-languages{
+    padding-top:5px;
+    gap:5px;
+  }
+
+  .nav-languages button{
+    font-size:10px;
+    padding:3px 1px;
+  }
+
+  .menu-btn{
+    font-size:23px;
+    padding:0;
+  }
+
+  nav{
+    top:105px;
+    padding:12px 5%;
+    gap:10px;
+    z-index:50;
+  }
+
+  nav a{
+    padding:3px 0;
+  }
+
+  /* HERO */
+  .hero{
+    height:490px;
+    min-height:490px;
+    padding:65px 12px 35px;
+  }
+
+  .hero-content{
+    padding:5px;
+  }
+
+  .eyebrow{
+    margin-bottom:10px;
+    font-size:9px;
+  }
+
+  .hero h1{
+    font-size:clamp(34px,9vw,43px);
+    line-height:1.05;
+    margin-bottom:10px;
+  }
+
+  .hero p{
+    margin-bottom:15px;
+    line-height:1.5;
+  }
+
+  .outline-btn{
+    padding:11px 15px;
+  }
+
+  .scroll{
+    bottom:10px;
+  }
+
+  /* BOOKING FORM */
+  .booking{
+    margin:-20px 10px 0;
+    padding:12px;
+    gap:9px;
+    border-radius:10px;
+  }
+
+  .booking label{
+    margin-bottom:3px;
+  }
+
+  .booking input,
+  .booking select{
+    padding:6px 0;
+  }
+
+  .booking .gold-btn{
+    padding:11px;
+  }
+
+  /* ALL SECTIONS */
+  .section{
+    padding:30px 5%;
+  }
+
+  .section-head{
+    margin-bottom:17px;
+  }
+
+  .section h2{
+    font-size:28px;
+  }
+
+  .section-head p{
+    margin-top:6px;
+  }
+
+  .intro{
+    gap:15px;
+  }
+
+  .intro-img img{
+    height:210px;
+  }
+
+  .intro-copy h2{
+    font-size:30px;
+  }
+
+  .intro-copy p{
+    margin:7px 0;
+  }
+
+  /* ROOMS */
+  .room-grid{
+    gap:12px;
+  }
+
+  .room-card img{
+    height:190px;
+  }
+
+  .room-info{
+    padding:12px;
+  }
+
+  /* AMENITIES */
+  .amenities{
+    margin-top:14px;
+  }
+
+  .amenity{
+    padding:13px 8px;
+  }
+
+  /* EXPERIENCE */
+  .experience-grid{
+    grid-template-rows:160px 115px 115px;
+    gap:6px;
+  }
+
+  /* GALLERY */
+  .gallery{
+    gap:5px;
+  }
+
+  .gallery img{
+    height:115px;
+  }
+
+  /* CTA */
+  .cta{
+    min-height:210px;
+    padding:18px 12px;
+  }
+
+  .cta h2{
+    font-size:30px;
+  }
+
+  /* FOOTER */
+  footer{
+    padding:25px 5% 12px;
+  }
+
+  .footer-grid{
+    gap:15px 10px;
+  }
+
+  .copyright{
+    margin-top:14px;
+  }
+
+  /* FLOATING CONTACT */
+  .float-contact{
+    right:10px;
+    bottom:12px;
+    gap:7px;
+  }
+
+  .float-contact a{
+    width:42px;
+    height:42px;
+  }
+}
 </style>
 </head>
 <body>
