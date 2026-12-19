@@ -750,6 +750,56 @@ header{
     white-space: nowrap !important;
   }
 }
+
+/* HOTEL DA NANG - LUXURY HERO */
+.hero-content {
+  background: rgba(2, 20, 29, 0.62) !important;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 18px;
+  padding: 30px 35px !important;
+  max-width: 1100px !important;
+  box-shadow: 0 15px 50px rgba(0,0,0,.25);
+}
+
+.hero h1 {
+  text-transform: uppercase !important;
+  text-shadow: 0 4px 18px rgba(0,0,0,.8) !important;
+  letter-spacing: -1px;
+}
+
+.hero h1 span {
+  color: #F4C542 !important;
+  display: inline-block;
+  margin-top: 10px;
+  text-shadow: 0 3px 15px rgba(0,0,0,.9);
+}
+
+.hero .eyebrow {
+  text-shadow: 0 2px 10px #000;
+}
+
+@media(max-width:600px) {
+  .hero-content {
+    width: 100%;
+    padding: 20px 9px !important;
+    border-radius: 12px;
+  }
+
+  .hero h1 {
+    font-size: clamp(25px, 7.2vw, 36px) !important;
+    line-height: 1.18 !important;
+    letter-spacing: -0.8px;
+  }
+
+  .hero h1 span {
+    font-size: clamp(20px, 6vw, 29px) !important;
+    margin-top: 12px;
+    white-space: nowrap;
+  }
+}
+  
 </style>
 </head>
 <body>
@@ -895,7 +945,9 @@ header{
 <script>
 const translations={
 vi:{
-book:'ĐẶT PHÒNG',hero1:'✦ CHÀO MỪNG ĐẾN VỚI HOTEL ĐÀ NẴNG ✦',hero2:'Nơi sang trọng<br><span>chạm đến đại dương</span>',hero3:'CHẠM ĐẾN SỰ THƯ THÁI · TẬN HƯỞNG TỪNG KHOẢNH KHẮC',hero4:'KHÁM PHÁ KHÁCH SẠN →',scroll:'CUỘN ĐỂ KHÁM PHÁ ↓',checkin:'Ngày nhận phòng',checkout:'Ngày trả phòng',guests:'Số khách',roomtype:'Loại phòng',search:'TÌM PHÒNG →',about1:'NGHỆ THUẬT ĐÓN TIẾP',about2:'Một nơi chốn.<br>Ngàn cảm xúc.',about3:'Chào mừng bạn đến với HOTEL ĐÀ NẴNG – nơi vẻ đẹp hiện đại hòa quyện cùng tinh thần nghỉ dưỡng ven biển. Từng chi tiết được chăm chút để mang đến một kỳ nghỉ trọn vẹn và đáng nhớ.',about4:'Tận hưởng không gian riêng tư, dịch vụ tận tâm và những khoảnh khắc thư thái trong hành trình khám phá thành phố biển xinh đẹp.',about5:'KHÁM PHÁ THÊM →',rooms1:'KHÔNG GIAN LƯU TRÚ',rooms2:'Không gian nghỉ dưỡng',rooms3:'Mỗi căn phòng là một trải nghiệm riêng, kết hợp sự tinh tế trong thiết kế và tiện nghi hiện đại.',room1:'Phòng Deluxe',room2:'Phòng Suite hướng biển',room3:'Phòng Suite Tổng thống',roomdesc1:'Không gian thanh lịch, tiện nghi hiện đại, lý tưởng cho kỳ nghỉ thư giãn.',roomdesc2:'Thức giấc cùng ánh bình minh và tầm nhìn tuyệt đẹp hướng biển.',roomdesc3:'Đỉnh cao của sự riêng tư, rộng rãi và trải nghiệm cao cấp.',night:'/ đêm',amenity1:'TIỆN ÍCH KHÁCH SẠN',amenity2:'Tiện ích đẳng cấp',amenity3:'Mọi trải nghiệm cần thiết cho kỳ nghỉ của bạn đều được chuẩn bị chu đáo.',pool:'Hồ bơi',pooldesc:'Hồ bơi thư giãn và không gian ngắm cảnh.',dining:'Ẩm thực cao cấp',diningdesc:'Ẩm thực tinh tế với những hương vị đặc sắc.',spa:'Spa thư giãn',spadesc:'Chăm sóc cơ thể và tái tạo năng lượng.',fitness:'Trung tâm thể hình',fitnessdesc:'Không gian tập luyện hiện đại.',exp1:'KHÁM PHÁ TRẢI NGHIỆM',exp2:'Hơn cả một kỳ nghỉ',exp3:'Không chỉ là nơi lưu trú, đó là hành trình tận hưởng những điều tuyệt vời.',exp4:'Hồ bơi & thư giãn',exp5:'Ẩm thực cao cấp',exp6:'Spa & chăm sóc sức khỏe',exp7:'Nhà hàng',exp8:'Khám phá Đà Nẵng',gallery1:'THƯ VIỆN HÌNH ẢNH',gallery2:'Khoảnh khắc đáng nhớ',gallery3:'Những góc nhìn tuyệt đẹp tạo nên dấu ấn cho kỳ nghỉ.',cta1:'HÀNH TRÌNH CỦA BẠN BẮT ĐẦU TỪ ĐÂY',cta2:'Kiến tạo kỳ nghỉ<br>đáng nhớ.',cta3:'ĐẶT KỲ NGHỈ →',footer1:'Không gian nghỉ dưỡng tinh tế giữa lòng thành phố biển. Hãy để chúng tôi chăm sóc kỳ nghỉ tiếp theo của bạn.',footer2:'Khám phá',footer3:'Về chúng tôi',footer4:'Phòng nghỉ',footer5:'Tiện ích',footer6:'Liên hệ',footer7:'Dịch vụ',footer8:'Đặt phòng',footer9:'Nhà hàng',footer10:'Spa & chăm sóc sức khỏe',footer11:'Hồ bơi',footer12:'Hỗ trợ khách hàng 24/7',toast:'Đã chuyển sang tiếng Việt',dateerror:'Ngày trả phòng phải sau ngày nhận phòng.'
+book:'ĐẶT PHÒNG',hero1:'✦ CHÀO MỪNG ĐẾN VỚI HOTEL ĐÀ NẴNG ✦',
+  hero2:'NƠI SANG TRỌNG<br><span>CHẠM ĐẾN ĐẠI DƯƠNG</span>',
+  hero3:'CHẠM ĐẾN SỰ THƯ THÁI · TẬN HƯỞNG TỪNG KHOẢNH KHẮC',hero4:'KHÁM PHÁ KHÁCH SẠN →',scroll:'CUỘN ĐỂ KHÁM PHÁ ↓',checkin:'Ngày nhận phòng',checkout:'Ngày trả phòng',guests:'Số khách',roomtype:'Loại phòng',search:'TÌM PHÒNG →',about1:'NGHỆ THUẬT ĐÓN TIẾP',about2:'Một nơi chốn.<br>Ngàn cảm xúc.',about3:'Chào mừng bạn đến với HOTEL ĐÀ NẴNG – nơi vẻ đẹp hiện đại hòa quyện cùng tinh thần nghỉ dưỡng ven biển. Từng chi tiết được chăm chút để mang đến một kỳ nghỉ trọn vẹn và đáng nhớ.',about4:'Tận hưởng không gian riêng tư, dịch vụ tận tâm và những khoảnh khắc thư thái trong hành trình khám phá thành phố biển xinh đẹp.',about5:'KHÁM PHÁ THÊM →',rooms1:'KHÔNG GIAN LƯU TRÚ',rooms2:'Không gian nghỉ dưỡng',rooms3:'Mỗi căn phòng là một trải nghiệm riêng, kết hợp sự tinh tế trong thiết kế và tiện nghi hiện đại.',room1:'Phòng Deluxe',room2:'Phòng Suite hướng biển',room3:'Phòng Suite Tổng thống',roomdesc1:'Không gian thanh lịch, tiện nghi hiện đại, lý tưởng cho kỳ nghỉ thư giãn.',roomdesc2:'Thức giấc cùng ánh bình minh và tầm nhìn tuyệt đẹp hướng biển.',roomdesc3:'Đỉnh cao của sự riêng tư, rộng rãi và trải nghiệm cao cấp.',night:'/ đêm',amenity1:'TIỆN ÍCH KHÁCH SẠN',amenity2:'Tiện ích đẳng cấp',amenity3:'Mọi trải nghiệm cần thiết cho kỳ nghỉ của bạn đều được chuẩn bị chu đáo.',pool:'Hồ bơi',pooldesc:'Hồ bơi thư giãn và không gian ngắm cảnh.',dining:'Ẩm thực cao cấp',diningdesc:'Ẩm thực tinh tế với những hương vị đặc sắc.',spa:'Spa thư giãn',spadesc:'Chăm sóc cơ thể và tái tạo năng lượng.',fitness:'Trung tâm thể hình',fitnessdesc:'Không gian tập luyện hiện đại.',exp1:'KHÁM PHÁ TRẢI NGHIỆM',exp2:'Hơn cả một kỳ nghỉ',exp3:'Không chỉ là nơi lưu trú, đó là hành trình tận hưởng những điều tuyệt vời.',exp4:'Hồ bơi & thư giãn',exp5:'Ẩm thực cao cấp',exp6:'Spa & chăm sóc sức khỏe',exp7:'Nhà hàng',exp8:'Khám phá Đà Nẵng',gallery1:'THƯ VIỆN HÌNH ẢNH',gallery2:'Khoảnh khắc đáng nhớ',gallery3:'Những góc nhìn tuyệt đẹp tạo nên dấu ấn cho kỳ nghỉ.',cta1:'HÀNH TRÌNH CỦA BẠN BẮT ĐẦU TỪ ĐÂY',cta2:'Kiến tạo kỳ nghỉ<br>đáng nhớ.',cta3:'ĐẶT KỲ NGHỈ →',footer1:'Không gian nghỉ dưỡng tinh tế giữa lòng thành phố biển. Hãy để chúng tôi chăm sóc kỳ nghỉ tiếp theo của bạn.',footer2:'Khám phá',footer3:'Về chúng tôi',footer4:'Phòng nghỉ',footer5:'Tiện ích',footer6:'Liên hệ',footer7:'Dịch vụ',footer8:'Đặt phòng',footer9:'Nhà hàng',footer10:'Spa & chăm sóc sức khỏe',footer11:'Hồ bơi',footer12:'Hỗ trợ khách hàng 24/7',toast:'Đã chuyển sang tiếng Việt',dateerror:'Ngày trả phòng phải sau ngày nhận phòng.'
 },
 en:{
 book:'BOOK NOW',hero1:'✦ WELCOME TO HOTEL DA NANG ✦',hero2:'Where Luxury<br><span>Meets The Ocean</span>',hero3:'FIND YOUR SERENITY · ENJOY EVERY MOMENT',hero4:'EXPLORE THE HOTEL →',scroll:'SCROLL TO DISCOVER ↓',checkin:'Check-in date',checkout:'Check-out date',guests:'Guests',roomtype:'Room type',search:'FIND A ROOM →',about1:'THE ART OF HOSPITALITY',about2:'One destination.<br>A thousand emotions.',about3:'Welcome to HOTEL DA NANG, where contemporary beauty blends with the spirit of coastal relaxation. Every detail is thoughtfully considered to create a complete and memorable stay.',about4:'Enjoy private spaces, attentive service and peaceful moments as you explore this beautiful coastal city.',about5:'DISCOVER MORE →',rooms1:'ACCOMMODATION',rooms2:'Rooms & Suites',rooms3:'Every room offers a distinctive experience, combining refined design with modern comforts.',room1:'Deluxe Room',room2:'Ocean View Suite',room3:'Presidential Suite',roomdesc1:'An elegant space with modern comforts, ideal for a relaxing getaway.',roomdesc2:'Wake up to the sunrise and beautiful ocean views.',roomdesc3:'The ultimate in privacy, spaciousness and premium comfort.',night:'/ night',amenity1:'HOTEL FACILITIES',amenity2:'Exceptional Facilities',amenity3:'Everything you need for a memorable stay, thoughtfully prepared.',pool:'Swimming Pool',pooldesc:'Relax by the pool and enjoy the scenic surroundings.',dining:'Fine Dining',diningdesc:'Refined cuisine with distinctive flavours.',spa:'Luxury Spa',spadesc:'Body care and relaxation to restore your energy.',fitness:'Fitness Center',fitnessdesc:'A modern space for your workout.',exp1:'DISCOVER THE EXPERIENCE',exp2:'More Than a Stay',exp3:'More than a place to stay, it is a journey filled with wonderful moments.',exp4:'Pool & Relaxation',exp5:'Fine Dining',exp6:'Spa & Wellness',exp7:'Restaurant',exp8:'Explore Da Nang',gallery1:'GALLERY',gallery2:'Moments to Remember',gallery3:'Beautiful views and details that make every stay memorable.',cta1:'YOUR JOURNEY STARTS HERE',cta2:'Make Your Stay<br>Unforgettable.',cta3:'BOOK YOUR STAY →',footer1:'An elegant retreat in the heart of the coastal city. Let us take care of your next stay.',footer2:'Explore',footer3:'About Us',footer4:'Rooms',footer5:'Facilities',footer6:'Contact',footer7:'Services',footer8:'Reservations',footer9:'Restaurant',footer10:'Spa & Wellness',footer11:'Swimming Pool',footer12:'24/7 Guest Support',toast:'Language changed to English',dateerror:'Check-out date must be after check-in date.'
