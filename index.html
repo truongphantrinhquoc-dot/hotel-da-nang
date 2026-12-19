@@ -166,6 +166,30 @@ footer h3{font-size:18px;margin-bottom:9px}
 footer p,footer a{font-size:11px;line-height:1.85}
 .copyright{margin-top:22px;line-height:1.7}
 }
+  .nav-languages {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 22px;
+  padding-left: 22px;
+  border-left: 1px solid rgba(255,255,255,.35);
+  white-space: nowrap;
+}
+
+.nav-languages button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.nav-languages button.active {
+  color: #D6A43B;
+  font-weight: bold;
+}
 </style>
 </head>
 <body>
@@ -179,9 +203,12 @@ footer p,footer a{font-size:11px;line-height:1.85}
 <a href="#contact">Liên hệ</a>
 </nav>
 <div class="header-right">
-<select class="lang" id="language" onchange="changeLang(this.value)">
-<option value="vi">VI</option><option value="en">EN</option><option value="ko">KO</option><option value="zh">中文</option>
-</select>
+<div class="nav-languages">
+  <button type="button" class="active" onclick="changeLang('vi')">Tiếng Việt</button>
+  <button type="button" onclick="changeLang('en')">English</button>
+  <button type="button" onclick="changeLang('ko')">한국어</button>
+  <button type="button" onclick="changeLang('zh')">中文</button>
+</div>
 <a href="#booking" class="book-top" data-i18n="book">ĐẶT PHÒNG</a>
 <button class="menu-btn" onclick="document.getElementById('nav').classList.toggle('show')">☰</button>
 </div>
