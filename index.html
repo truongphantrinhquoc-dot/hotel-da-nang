@@ -1,6 +1,5 @@
 
 <!DOCTYPE html>
-<html lang="vi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -197,10 +196,43 @@ header{
 }
 
 .nav-languages{
-  gap:6px;
-  margin-left:5px;
-  padding-left:7px;
-  flex-shrink:0;
+  display:flex;
+  width:100%;
+  flex:1;
+  justify-content:space-between;
+  align-items:center;
+  gap:0;
+  margin:0;
+  padding:9px 0 0;
+  border-left:none;
+  border-top:1px solid rgba(255,255,255,.25);
+  box-sizing:border-box;
+}
+
+.nav-languages button{
+  font-size:11px;
+  white-space:nowrap;
+  padding:5px 2px;
+}
+
+header{
+  height:auto;
+  min-height:100px;
+  flex-wrap:wrap;
+  align-content:center;
+}
+
+.logo{
+  flex:1;
+}
+
+.header-right{
+  width:100%;
+  justify-content:space-between;
+}
+
+.menu-btn{
+  margin-left:8px;
 }
 
 .nav-languages button{
