@@ -588,6 +588,120 @@ header{
     font-size:20px;
   }
 }
+  /* ===== SOCIAL NETWORK CONTACT BUTTONS ===== */
+
+.float-contact{
+  position:fixed !important;
+  right:16px !important;
+  bottom:20px !important;
+  z-index:99999 !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:flex-end !important;
+  gap:10px !important;
+}
+
+.float-contact a{
+  width:auto !important;
+  min-width:150px !important;
+  height:48px !important;
+  padding:0 16px !important;
+  box-sizing:border-box !important;
+  border:0 !important;
+  border-radius:50px !important;
+  display:flex !important;
+  flex-direction:row !important;
+  align-items:center !important;
+  justify-content:flex-start !important;
+  gap:11px !important;
+  color:#fff !important;
+  text-decoration:none !important;
+  font-family:Arial,sans-serif !important;
+  font-size:13px !important;
+  font-weight:700 !important;
+  box-shadow:0 4px 14px rgba(0,0,0,.18) !important;
+  transition:transform .2s ease !important;
+}
+
+.float-contact a:hover{
+  transform:translateY(-3px) !important;
+}
+
+.float-contact a span{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  font-size:13px !important;
+  line-height:1 !important;
+  white-space:nowrap !important;
+}
+
+.float-contact .contact-icon{
+  width:25px !important;
+  height:25px !important;
+  flex:0 0 25px !important;
+  font-size:21px !important;
+}
+
+.float-contact .zalo-icon{
+  background:#0878E8 !important;
+  color:#fff !important;
+  border-radius:50% !important;
+  font-size:9px !important;
+}
+
+/* WHATSAPP */
+.float-contact .contact-whatsapp{
+  background:#25D366 !important;
+  color:#fff !important;
+}
+
+/* ZALO */
+.float-contact .contact-zalo{
+  background:#fff !important;
+  color:#0866C6 !important;
+}
+
+/* HOTLINE */
+.float-contact .contact-hotline{
+  background:#B88B36 !important;
+  color:#fff !important;
+}
+
+/* FACEBOOK */
+.float-contact .contact-facebook{
+  background:#1877F2 !important;
+  color:#fff !important;
+}
+
+/* TIKTOK */
+.float-contact .contact-tiktok{
+  background:#111 !important;
+  color:#fff !important;
+}
+
+/* MOBILE */
+@media(max-width:650px){
+  .float-contact{
+    right:10px !important;
+    bottom:14px !important;
+    gap:8px !important;
+  }
+
+  .float-contact a{
+    min-width:145px !important;
+    height:44px !important;
+    padding:0 13px !important;
+    gap:9px !important;
+    font-size:12px !important;
+  }
+
+  .float-contact .contact-icon{
+    width:24px !important;
+    height:24px !important;
+    flex-basis:24px !important;
+  }
+}
 </style>
 </head>
 <body>
