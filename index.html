@@ -117,10 +117,16 @@ header{min-height:72px;padding:12px 4%;gap:8px}
 .menu-btn{display:block;font-size:27px}
 .header-right{gap:7px}
 .lang{padding:7px 8px;font-size:12px}
-nav{display:none;position:absolute;top:72px;left:0;width:100%;padding:20px 6%;background:#062b3a;flex-direction:column;align-items:stretch;gap:18px;font-size:12px}
+nav{display:none;position:absolute;top:100px;
+  left:0;width:100%;padding:20px 6%;background:#062b3a;flex-direction:column;align-items:stretch;gap:18px;font-size:12px}
 nav.show{display:flex}
 nav a{padding:4px 0}
-.header-right .book-top{display:none}
+.header-right .book-top{
+  display:inline-flex;
+  font-size:10px;
+  padding:9px 12px;
+  white-space:nowrap;
+}
 .hero{height:590px;min-height:590px;padding:100px 13px 60px}
 .hero:before{background:linear-gradient(180deg,#03182594,#031f2f57 45%,#031825c2),url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=85') center/cover}
 .hero-content{padding:12px}
